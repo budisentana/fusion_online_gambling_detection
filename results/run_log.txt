@@ -1,0 +1,72 @@
+=== run started 2026-11-27 22:16:30  args={'data': '/mnt/c/Project/Online Gambling/rerun/prep_local', 'out': '/mnt/c/Project/Online Gambling/rerun/results', 'seeds': [42, 43, 44], 'patience': 10, 'epochs': 50, 'batch': 32, 'lr': 0.0001, 'max_len': 150, 'w2v_epochs': 20, 'check': False, 'quick': False}
+Loaded 868 pages: 326 gambling, 542 clean
+Pages with no usable tokens after normalisation: 3
+--- seed 42
+split sizes train/val/test = 520/174/174; gambling in each = 195/65/66
+Word2Vec vocabulary (train split, min_count=2): 3367 tokens
+    [text] seed 42 epoch 1/50 val_acc=0.6264 val_loss=0.6695 (38s)
+    [text] seed 42 epoch 10/50 val_acc=0.9310 val_loss=0.1605 (1331s)
+    [text] seed 42 epoch 20/50 val_acc=0.9310 val_loss=0.1760 (1792s)
+    [text] seed 42 early stop at epoch 26 (no validation improvement for 10 epochs; best epoch 16)
+  text: TEST acc=0.9770 (TP=65 TN=105 FP=3 FN=1) best epoch 16
+    [visual] seed 42 epoch 1/50 val_acc=0.3908 val_loss=0.7101 (0s)
+    [visual] seed 42 epoch 10/50 val_acc=0.9310 val_loss=0.4322 (1s)
+    [visual] seed 42 epoch 20/50 val_acc=0.9598 val_loss=0.1942 (2s)
+    [visual] seed 42 early stop at epoch 30 (no validation improvement for 10 epochs; best epoch 20)
+  visual: TEST acc=0.8966 (TP=58 TN=98 FP=10 FN=8) best epoch 20
+    [fusion] seed 42 epoch 1/50 val_acc=0.6322 val_loss=0.6548 (70s)
+    [fusion] seed 42 epoch 10/50 val_acc=0.9943 val_loss=0.0299 (849s)
+    [fusion] seed 42 early stop at epoch 20 (no validation improvement for 10 epochs; best epoch 10)
+  fusion: TEST acc=0.9943 (TP=66 TN=107 FP=1 FN=0) best epoch 10
+--- seed 43
+split sizes train/val/test = 520/174/174; gambling in each = 195/65/66
+Word2Vec vocabulary (train split, min_count=2): 3352 tokens
+    [text] seed 43 epoch 1/50 val_acc=0.8046 val_loss=0.6731 (39s)
+    [text] seed 43 epoch 10/50 val_acc=0.9310 val_loss=0.1384 (336s)
+    [text] seed 43 epoch 20/50 val_acc=0.9425 val_loss=0.1222 (598s)
+    [text] seed 43 epoch 30/50 val_acc=0.9540 val_loss=0.0807 (988s)
+    [text] seed 43 epoch 40/50 val_acc=0.9483 val_loss=0.0893 (1296s)
+    [text] seed 43 epoch 50/50 val_acc=0.9080 val_loss=0.3110 (1546s)
+  text: TEST acc=0.9828 (TP=63 TN=108 FP=0 FN=3) best epoch 49
+    [visual] seed 43 epoch 1/50 val_acc=0.7299 val_loss=0.6750 (0s)
+    [visual] seed 43 epoch 10/50 val_acc=0.9655 val_loss=0.3927 (1s)
+    [visual] seed 43 epoch 20/50 val_acc=0.9655 val_loss=0.1750 (1s)
+    [visual] seed 43 epoch 30/50 val_acc=0.9713 val_loss=0.1169 (1s)
+    [visual] seed 43 epoch 40/50 val_acc=0.9655 val_loss=0.0973 (2s)
+    [visual] seed 43 epoch 50/50 val_acc=0.9713 val_loss=0.0909 (2s)
+  visual: TEST acc=0.9483 (TP=59 TN=106 FP=2 FN=7) best epoch 50
+    [fusion] seed 43 epoch 1/50 val_acc=0.5000 val_loss=0.6836 (21s)
+    [fusion] seed 43 epoch 10/50 val_acc=0.9943 val_loss=0.0291 (245s)
+    [fusion] seed 43 epoch 20/50 val_acc=0.9943 val_loss=0.0112 (522s)
+    [fusion] seed 43 early stop at epoch 23 (no validation improvement for 10 epochs; best epoch 13)
+  fusion: TEST acc=0.9885 (TP=64 TN=108 FP=0 FN=2) best epoch 13
+--- seed 44
+split sizes train/val/test = 520/174/174; gambling in each = 195/65/66
+Word2Vec vocabulary (train split, min_count=2): 3417 tokens
+    [text] seed 44 epoch 1/50 val_acc=0.8046 val_loss=0.6684 (22s)
+    [text] seed 44 epoch 10/50 val_acc=0.9253 val_loss=0.2120 (216s)
+    [text] seed 44 epoch 20/50 val_acc=0.9368 val_loss=0.1996 (447s)
+    [text] seed 44 epoch 30/50 val_acc=0.9310 val_loss=0.1560 (675s)
+    [text] seed 44 epoch 40/50 val_acc=0.9425 val_loss=0.1776 (889s)
+    [text] seed 44 early stop at epoch 47 (no validation improvement for 10 epochs; best epoch 37)
+  text: TEST acc=0.9713 (TP=62 TN=107 FP=1 FN=4) best epoch 37
+    [visual] seed 44 epoch 1/50 val_acc=0.5172 val_loss=0.6836 (0s)
+    [visual] seed 44 epoch 10/50 val_acc=0.9425 val_loss=0.3744 (0s)
+    [visual] seed 44 epoch 20/50 val_acc=0.9713 val_loss=0.1982 (1s)
+    [visual] seed 44 epoch 30/50 val_acc=0.9655 val_loss=0.1467 (1s)
+    [visual] seed 44 early stop at epoch 36 (no validation improvement for 10 epochs; best epoch 26)
+  visual: TEST acc=0.9598 (TP=60 TN=107 FP=1 FN=6) best epoch 26
+    [fusion] seed 44 epoch 1/50 val_acc=0.8851 val_loss=0.6707 (21s)
+    [fusion] seed 44 epoch 10/50 val_acc=0.9655 val_loss=0.1122 (216s)
+    [fusion] seed 44 epoch 20/50 val_acc=0.9828 val_loss=0.0888 (433s)
+    [fusion] seed 44 early stop at epoch 22 (no validation improvement for 10 epochs; best epoch 12)
+  fusion: TEST acc=0.9885 (TP=65 TN=107 FP=1 FN=1) best epoch 12
+
+Mean and SD over seeds (test split):
+       accuracy         gambling_precision         gambling_recall         gambling_f1        
+           mean     std               mean     std            mean     std        mean     std
+model                                                                                         
+fusion   0.9904  0.0033             0.9900  0.0087          0.9848  0.0152      0.9873  0.0045
+text     0.9770  0.0057             0.9800  0.0223          0.9596  0.0231      0.9694  0.0078
+visual   0.9349  0.0337             0.9346  0.0712          0.8939  0.0152      0.9132  0.0419
+=== done

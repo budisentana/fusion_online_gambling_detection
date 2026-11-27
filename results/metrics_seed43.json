@@ -1,0 +1,82 @@
+{
+  "seed": 43,
+  "metrics": {
+    "text": {
+      "n": 174,
+      "TP": 63,
+      "TN": 108,
+      "FP": 0,
+      "FN": 3,
+      "accuracy": 0.9827586206896551,
+      "acc_ci95_low": 0.9504424071686066,
+      "acc_ci95_high": 0.9964302015059716,
+      "gambling_precision": 1.0,
+      "gambling_recall": 0.9545454545454546,
+      "gambling_f1": 0.9767441860465117,
+      "clean_precision": 0.972972972972973,
+      "clean_recall": 1.0,
+      "clean_f1": 0.9863013698630138,
+      "model": "text",
+      "seed": 43,
+      "best_epoch": 49,
+      "val_accuracy": 0.9597701149425287
+    },
+    "visual": {
+      "n": 174,
+      "TP": 59,
+      "TN": 106,
+      "FP": 2,
+      "FN": 7,
+      "accuracy": 0.9482758620689655,
+      "acc_ci95_low": 0.904084660789658,
+      "acc_ci95_high": 0.9760787400508656,
+      "gambling_precision": 0.9672131147540983,
+      "gambling_recall": 0.8939393939393939,
+      "gambling_f1": 0.9291338582677166,
+      "clean_precision": 0.9380530973451328,
+      "clean_recall": 0.9814814814814815,
+      "clean_f1": 0.9592760180995475,
+      "model": "visual",
+      "seed": 43,
+      "best_epoch": 50,
+      "val_accuracy": 0.9712643678160919
+    },
+    "fusion": {
+      "n": 174,
+      "TP": 64,
+      "TN": 108,
+      "FP": 0,
+      "FN": 2,
+      "accuracy": 0.9885057471264368,
+      "acc_ci95_low": 0.9590975337894819,
+      "acc_ci95_high": 0.9986049488282716,
+      "gambling_precision": 1.0,
+      "gambling_recall": 0.9696969696969697,
+      "gambling_f1": 0.9846153846153847,
+      "clean_precision": 0.9818181818181818,
+      "clean_recall": 1.0,
+      "clean_f1": 0.9908256880733944,
+      "model": "fusion",
+      "seed": 43,
+      "best_epoch": 13,
+      "val_accuracy": 1.0
+    }
+  },
+  "mcnemar": {
+    "fusion_vs_text": {
+      "a_right_b_wrong": 2,
+      "a_wrong_b_right": 1,
+      "p_exact_two_sided": 1.0
+    },
+    "fusion_vs_visual": {
+      "a_right_b_wrong": 9,
+      "a_wrong_b_right": 2,
+      "p_exact_two_sided": 0.0654296875
+    },
+    "text_vs_visual": {
+      "a_right_b_wrong": 9,
+      "a_wrong_b_right": 3,
+      "p_exact_two_sided": 0.14599609375
+    }
+  }
+}

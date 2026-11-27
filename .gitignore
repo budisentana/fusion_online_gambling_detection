@@ -1,0 +1,5 @@
+mapping_private.csv
+prep_local/
+resnet34_features.npy
+*.tar
+__pycache__/

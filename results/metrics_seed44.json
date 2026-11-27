@@ -1,0 +1,82 @@
+{
+  "seed": 44,
+  "metrics": {
+    "text": {
+      "n": 174,
+      "TP": 62,
+      "TN": 107,
+      "FP": 1,
+      "FN": 4,
+      "accuracy": 0.9712643678160919,
+      "acc_ci95_low": 0.9342175731228832,
+      "acc_ci95_high": 0.990605130379652,
+      "gambling_precision": 0.9841269841269841,
+      "gambling_recall": 0.9393939393939394,
+      "gambling_f1": 0.9612403100775193,
+      "clean_precision": 0.963963963963964,
+      "clean_recall": 0.9907407407407407,
+      "clean_f1": 0.9771689497716894,
+      "model": "text",
+      "seed": 44,
+      "best_epoch": 37,
+      "val_accuracy": 0.9482758620689655
+    },
+    "visual": {
+      "n": 174,
+      "TP": 60,
+      "TN": 107,
+      "FP": 1,
+      "FN": 6,
+      "accuracy": 0.9597701149425287,
+      "acc_ci95_low": 0.9188702452638977,
+      "acc_ci95_high": 0.9836749366417054,
+      "gambling_precision": 0.9836065573770492,
+      "gambling_recall": 0.9090909090909091,
+      "gambling_f1": 0.9448818897637795,
+      "clean_precision": 0.9469026548672567,
+      "clean_recall": 0.9907407407407407,
+      "clean_f1": 0.9683257918552035,
+      "model": "visual",
+      "seed": 44,
+      "best_epoch": 26,
+      "val_accuracy": 0.9712643678160919
+    },
+    "fusion": {
+      "n": 174,
+      "TP": 65,
+      "TN": 107,
+      "FP": 1,
+      "FN": 1,
+      "accuracy": 0.9885057471264368,
+      "acc_ci95_low": 0.9590975337894819,
+      "acc_ci95_high": 0.9986049488282716,
+      "gambling_precision": 0.9848484848484849,
+      "gambling_recall": 0.9848484848484849,
+      "gambling_f1": 0.9848484848484849,
+      "clean_precision": 0.9907407407407407,
+      "clean_recall": 0.9907407407407407,
+      "clean_f1": 0.9907407407407407,
+      "model": "fusion",
+      "seed": 44,
+      "best_epoch": 12,
+      "val_accuracy": 0.9827586206896551
+    }
+  },
+  "mcnemar": {
+    "fusion_vs_text": {
+      "a_right_b_wrong": 4,
+      "a_wrong_b_right": 1,
+      "p_exact_two_sided": 0.375
+    },
+    "fusion_vs_visual": {
+      "a_right_b_wrong": 7,
+      "a_wrong_b_right": 2,
+      "p_exact_two_sided": 0.1796875
+    },
+    "text_vs_visual": {
+      "a_right_b_wrong": 6,
+      "a_wrong_b_right": 4,
+      "p_exact_two_sided": 0.75390625
+    }
+  }
+}
