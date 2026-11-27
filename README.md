@@ -31,3 +31,9 @@ numbers in the earlier version of the manuscript. All results come from this run
 ## Notes
 - The mapping from anonymous IDs to original file names is not published (the names contain domain names).
 - CPU training is not bit-for-bit repeatable on a different machine; the seeds fix the split and the initialisation.
+
+## Data
+`data/pages/` holds the 868 pages used in the experiment: each has a 224x224 JPEG of the screenshot (`<id>.jpg`) and the OCR text (`<id>.txt`),
+named by anonymous ID (`g` = gambling, `c` = clean). `data/manifest.csv` lists the IDs, labels, original screenshot size and capture-file date.
+Original website names were removed from the file names. The screenshots are resized copies of captures of public web pages and may show
+page content; two OCR text fragments that looked like e-mail addresses were removed.
